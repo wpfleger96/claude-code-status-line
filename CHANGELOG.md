@@ -1,5 +1,26 @@
 # CHANGELOG
 
+## [0.15.1](https://github.com/wpfleger96/claude-code-status-line/compare/v0.15.0...v0.15.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* isolate widget rendering failures ([#75](https://github.com/wpfleger96/claude-code-status-line/issues/75)) ([c5b9999](https://github.com/wpfleger96/claude-code-status-line/commit/c5b99998d5407eeb1fe74f9540f5c14ed79bb03d))
+
+
+### Chores
+
+* **deps:** Lock file maintenance ([#80](https://github.com/wpfleger96/claude-code-status-line/issues/80)) ([3d070a7](https://github.com/wpfleger96/claude-code-status-line/commit/3d070a73b7933597af6e35c8dd7ff2f4496d6c71))
+
+
+### Continuous Integration
+
+* sync CI workflow ([9b7991c](https://github.com/wpfleger96/claude-code-status-line/commit/9b7991c73a24af1eabd26368ae10e04b8fea3955))
+* sync publish workflow ([cac432b](https://github.com/wpfleger96/claude-code-status-line/commit/cac432bff9cb6516b9941d819ad3c1d12c6cc42e))
+* sync release workflow ([a2c4175](https://github.com/wpfleger96/claude-code-status-line/commit/a2c4175a167cd9b7f0ad7e332f716a2aedca1471))
+* sync shared files ([9947d55](https://github.com/wpfleger96/claude-code-status-line/commit/9947d5566d9248f55f6416cba64563766ffa58f5))
+* sync shared files ([d529527](https://github.com/wpfleger96/claude-code-status-line/commit/d529527c14949e56aed69b36c2d95138b4baaf4b))
+
 ## [0.15.0](https://github.com/wpfleger96/claude-code-status-line/compare/v0.14.0...v0.15.0) (2026-11-10)
 
 

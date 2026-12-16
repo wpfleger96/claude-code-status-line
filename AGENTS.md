@@ -146,4 +146,4 @@ Fixtures in `tests/conftest.py`: `mock_stdin`, `sample_input_payload`, `basic_se
 | CLI commands (install/doctor) | `cli/commands.py`, `statusline.py` (argparse setup) |
 | Git status display | `utils/git.py`, `widgets/builtin/git.py` |
 | Installation automation | `scripts/install.sh`, `scripts/uninstall.sh` |
-| Release process | `.github/workflows/release.yml`, `pyproject.toml` (semantic-release config) |
+| Release process | `.github/workflows/shared-release.yml`, `pyproject.toml` (semantic-release config) |

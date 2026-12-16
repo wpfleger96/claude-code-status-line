@@ -1,5 +1,38 @@
 # CHANGELOG
 
+## [0.15.1](https://github.com/wpfleger96/claude-code-status-line/compare/v0.15.0...v0.15.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* isolate widget rendering failures ([#75](https://github.com/wpfleger96/claude-code-status-line/issues/75)) ([c5b9999](https://github.com/wpfleger96/claude-code-status-line/commit/c5b99998d5407eeb1fe74f9540f5c14ed79bb03d))
+
+
+### Chores
+
+* **deps:** Lock file maintenance ([#80](https://github.com/wpfleger96/claude-code-status-line/issues/80)) ([3d070a7](https://github.com/wpfleger96/claude-code-status-line/commit/3d070a73b7933597af6e35c8dd7ff2f4496d6c71))
+* **deps:** Update dependency pytest to &gt;=9.2,&lt;10 ([#79](https://github.com/wpfleger96/claude-code-status-line/issues/79)) ([f904d09](https://github.com/wpfleger96/claude-code-status-line/commit/f904d09ce84753e4f9a8942797d31651abd75a37))
+* sync pre-commit hook ([b2bd611](https://github.com/wpfleger96/claude-code-status-line/commit/b2bd6115db4339b8ed53fbdfe92b4efc4186f0ef))
+
+
+### Continuous Integration
+
+* sync CI workflow ([002ea47](https://github.com/wpfleger96/claude-code-status-line/commit/002ea474f71f7a0a7378cea9d8545d84a9a60e81))
+* sync CI workflow ([9b7991c](https://github.com/wpfleger96/claude-code-status-line/commit/9b7991c73a24af1eabd26368ae10e04b8fea3955))
+* sync publish workflow ([d059da5](https://github.com/wpfleger96/claude-code-status-line/commit/d059da593712c1e53c531a5fb0b1d3dd884508e7))
+* sync publish workflow ([cac432b](https://github.com/wpfleger96/claude-code-status-line/commit/cac432bff9cb6516b9941d819ad3c1d12c6cc42e))
+* sync release workflow ([14fc3b2](https://github.com/wpfleger96/claude-code-status-line/commit/14fc3b282fc751c2133ffeeecf52d2b5b1b0bacf))
+* sync release workflow ([a2c4175](https://github.com/wpfleger96/claude-code-status-line/commit/a2c4175a167cd9b7f0ad7e332f716a2aedca1471))
+* sync shared files ([4cd18c9](https://github.com/wpfleger96/claude-code-status-line/commit/4cd18c93ae671c54aa59838e1f7dccc12cb6e8cf))
+* sync shared files ([ce43c36](https://github.com/wpfleger96/claude-code-status-line/commit/ce43c3658f0256b1a969124ab3a55da97880d574))
+* sync shared files ([9947d55](https://github.com/wpfleger96/claude-code-status-line/commit/9947d5566d9248f55f6416cba64563766ffa58f5))
+* sync shared files ([d529527](https://github.com/wpfleger96/claude-code-status-line/commit/d529527c14949e56aed69b36c2d95138b4baaf4b))
+
+
+### Documentation
+
+* update references to renamed shared workflows ([#82](https://github.com/wpfleger96/claude-code-status-line/issues/82)) ([9e4b098](https://github.com/wpfleger96/claude-code-status-line/commit/9e4b098ba959c8398369e7cb0faf59f8abaefdf3))
+
 ## [0.15.0](https://github.com/wpfleger96/claude-code-status-line/compare/v0.14.0...v0.15.0) (2026-11-10)
 
 
